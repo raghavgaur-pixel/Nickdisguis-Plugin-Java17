@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Nickdisguis:jar">
+    <output-path>$USER_HOME$/Desktop/Plugins Minecraft</output-path>
+    <root id="archive" name="Nickdisguis.jar">
+      <element id="module-output" name="Nickdisguis" />
+    </root>
+  </artifact>
+</component>

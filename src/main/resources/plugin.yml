@@ -1,0 +1,12 @@
+name: Nickdisguis
+version: 1.1
+main: com.raghavgaur.Nickdisguis
+api-version: 1.20
+depend: [LuckPerms]
+commands:
+  nick:
+    description: Nick yourself
+    usage: /nick OR /nick <name> <rank>
+  unnick:
+    description: Remove your nickname
+    usage: /unnick
